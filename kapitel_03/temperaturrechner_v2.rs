@@ -31,7 +31,7 @@ fn main() {
         }
     };
 
-    // match auf die Wahl des spielenden, um die entsprechende Aufforderung
+    // match auf die Wahl des Benutzers, um die entsprechende Aufforderung
     // und die Information, ob es sich um Fahrenheit handelt, zu setzen.
     let (aufforderung, ist_fahrenheit) = match wahl {
         1 => ("Bitte gib die Temperatur in Fahrenheit ein:", true),
@@ -59,7 +59,7 @@ fn main() {
     let (ergebnis, einheit_eingabe, einheit_ergebnis) = if ist_fahrenheit {
         ((grad - 32.0) * 5.0 / 9.0, "°F", "°C")
     } else {
-        ((grad * 9.0 / 5.0) + 32.0, "°C", "°F")
+        ((grad * 9,0 / 5.0) + 32.0, "°C", "°F")
     };
 
     println!(
